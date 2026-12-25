@@ -1,5 +1,5 @@
 name = "moonlight2"
-main = "index.js"
+main = "dist/bundle_plain.js"
 compatibility_date = "2025-09-01"
 
 #[observability]
